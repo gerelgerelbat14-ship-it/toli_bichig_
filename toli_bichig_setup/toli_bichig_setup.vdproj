@@ -15,55 +15,31 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_34B2DDB0C7984AA39EA432B90DF90E81"
+        "MsmKey" = "8:_43CE16828C10419D956881587D93A303"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_4B7C6A25B4DF4086AE548A005111F60D"
+        "MsmKey" = "8:_56533F959BD7434B83ABA082C0CE21B6"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_8FA2259F9F44492D9DBACC834A23A2ED"
+        "MsmKey" = "8:_6E21D90CFA4449FC908B5475B7CC18A9"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_966E5541C2AF4E168759703079802ADF"
+        "MsmKey" = "8:_8E17DA0613D2443D854C950A936D363E"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_CAD3B78976A84D708BB759809CCCACC5"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_D0A5842006334F7A90AF0EB156F0A21E"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_D3B791F34BF941C5BE6811F4B1CA72D6"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_E0F6D3DF23614E0892DF3D66CEE8F0B1"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_E2F87BBA777C4E69A9F55C324586B206"
+        "MsmKey" = "8:_F21A9F43BE2846DCAD2FFD6B702C9058"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -164,29 +140,9 @@
         }
         "File"
         {
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_4B7C6A25B4DF4086AE548A005111F60D"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_43CE16828C10419D956881587D93A303"
             {
-            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\icon.toli"
-            "TargetName" = "8:icon.toli"
-            "Tag" = "8:"
-            "Folder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_CAD3B78976A84D708BB759809CCCACC5"
-            {
-            "SourcePath" = "8:C:\\toli-db\\toli.db"
+            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\dict\\toli.db"
             "TargetName" = "8:toli.db"
             "Tag" = "8:"
             "Folder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
@@ -204,10 +160,10 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_D0A5842006334F7A90AF0EB156F0A21E"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_56533F959BD7434B83ABA082C0CE21B6"
             {
-            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\toli.icon"
-            "TargetName" = "8:toli.icon"
+            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\toli.ico"
+            "TargetName" = "8:toli.ico"
             "Tag" = "8:"
             "Folder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
             "Condition" = "8:"
@@ -224,29 +180,9 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_D3B791F34BF941C5BE6811F4B1CA72D6"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_8E17DA0613D2443D854C950A936D363E"
             {
-            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\zurag2.png"
-            "TargetName" = "8:zurag2.png"
-            "Tag" = "8:"
-            "Folder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_E0F6D3DF23614E0892DF3D66CEE8F0B1"
-            {
-            "SourcePath" = "8:C:\\toli-db\\saved.db"
+            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\dict\\saved.db"
             "TargetName" = "8:saved.db"
             "Tag" = "8:"
             "Folder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
@@ -264,10 +200,10 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_E2F87BBA777C4E69A9F55C324586B206"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_F21A9F43BE2846DCAD2FFD6B702C9058"
             {
-            "SourcePath" = "8:..\\toli_bichig_\\bin\\Release\\net9.0-windows\\toli_bichig_.exe"
-            "TargetName" = "8:toli_bichig_.exe"
+            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\dict\\x64\\SQLite.Interop.dll"
+            "TargetName" = "8:SQLite.Interop.dll"
             "Tag" = "8:"
             "Folder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
             "Condition" = "8:"
@@ -292,7 +228,7 @@
         {
             "{3C67513D-01DD-4637-8A68-80971EB9504F}:_342EEF2388E64F6F8E84389EDC27CA7C"
             {
-            "DefaultLocation" = "8:[ProgramFilesFolder][Manufacturer]\\[ProductName]"
+            "DefaultLocation" = "8:[ProgramFiles64Folder][Manufacturer]\\[ProductName]"
             "Name" = "8:#1925"
             "AlwaysCreate" = "11:FALSE"
             "Condition" = "8:"
@@ -339,20 +275,20 @@
         "Product"
         {
         "Name" = "8:Microsoft Visual Studio"
-        "ProductName" = "8:toli_bichig_setup"
+        "ProductName" = "8:Toli Bichig"
         "ProductCode" = "8:{EAFBCAAE-E303-46F3-80B5-86C1BF96ADCD}"
-        "PackageCode" = "8:{594005CD-5118-495A-A36D-8EBC7FF007D7}"
+        "PackageCode" = "8:{42F9F57A-E64B-4500-8F27-6C7885B480DF}"
         "UpgradeCode" = "8:{0193ED7B-6B2E-4AB4-9D8D-C63619DB95DE}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
-        "RemovePreviousVersions" = "11:FALSE"
+        "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
         "ProductVersion" = "8:1.0.0"
-        "Manufacturer" = "8:Default Company Name"
+        "Manufacturer" = "8:MUBIS"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
-        "Title" = "8:toli_bichig_setup"
+        "Title" = "8:Toli bichig suulgah"
         "Subject" = "8:"
         "ARPCONTACT" = "8:Default Company Name"
         "Keywords" = "8:"
@@ -362,7 +298,7 @@
         "ARPIconIndex" = "3:0"
         "SearchPath" = "8:"
         "UseSystemSearchPath" = "11:TRUE"
-        "TargetPlatform" = "3:0"
+        "TargetPlatform" = "3:1"
         "PreBuildEvent" = "8:"
         "PostBuildEvent" = "8:"
         "RunPostBuildEvent" = "3:0"
@@ -461,15 +397,29 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_4B5EC9C378A54F8E8D2F09FA820CD7F6"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_A194D91BBFB1405D9840041371139ED8"
             {
-            "Name" = "8:toli bichig"
+            "Name" = "8:Toli Bichig"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_E2F87BBA777C4E69A9F55C324586B206"
+            "Target" = "8:_6E21D90CFA4449FC908B5475B7CC18A9"
+            "Folder" = "8:_BD4FE1CF986646278199B160256FBE28"
+            "WorkingFolder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
+            "Icon" = "8:"
+            "Feature" = "8:"
+            }
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_F73EB110FF634F108EC675723E3896F5"
+            {
+            "Name" = "8:Toli Bichig"
+            "Arguments" = "8:"
+            "Description" = "8:"
+            "ShowCmd" = "3:1"
+            "IconIndex" = "3:0"
+            "Transitive" = "11:FALSE"
+            "Target" = "8:_6E21D90CFA4449FC908B5475B7CC18A9"
             "Folder" = "8:_BE6668104A504B28A4FCF0A1E808EA8E"
             "WorkingFolder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
             "Icon" = "8:"
@@ -874,63 +824,7 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_34B2DDB0C7984AA39EA432B90DF90E81"
-            {
-            "SourcePath" = "8:..\\toli_bichig_\\obj\\Release\\net9.0-windows\\apphost.exe"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:"
-            "OutputGroupCanonicalName" = "8:PublishItems"
-            "OutputProjectGuid" = "8:{76FEBFE1-8EFF-4506-B351-54209B6A495A}"
-            "ShowKeyOutput" = "11:TRUE"
-                "ExcludeFilters"
-                {
-                }
-            }
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_8FA2259F9F44492D9DBACC834A23A2ED"
-            {
-            "SourcePath" = "8:..\\toli_bichig_\\obj\\Release\\net9.0-windows\\toli_bichig_.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_342EEF2388E64F6F8E84389EDC27CA7C"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:"
-            "OutputGroupCanonicalName" = "8:Built"
-            "OutputProjectGuid" = "8:{76FEBFE1-8EFF-4506-B351-54209B6A495A}"
-            "ShowKeyOutput" = "11:TRUE"
-                "ExcludeFilters"
-                {
-                }
-            }
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_966E5541C2AF4E168759703079802ADF"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_6E21D90CFA4449FC908B5475B7CC18A9"
             {
             "SourcePath" = "8:..\\toli_bichig_\\obj\\Release\\net9.0-windows\\toli_bichig_.dll"
             "TargetName" = "8:"

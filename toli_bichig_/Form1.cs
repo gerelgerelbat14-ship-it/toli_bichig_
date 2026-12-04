@@ -29,7 +29,7 @@ namespace toli_bichig_
         Button btnEdit;
         Button btnDelete;
         Button btnClear;
-        Button btnSave;
+        Button btnSave; 
         Button btnAbout;
 
         int? selectedWordId = null;
